@@ -11,7 +11,7 @@ export default function Index() {
           <div id="welcome">
             <h1>
               <span> Hello there, </span>
-              Welcome @global-rent/gr-client 👋
+              Welcome Ghislain 👋
             </h1>
           </div>
 
